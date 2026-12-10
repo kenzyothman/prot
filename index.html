@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdallah Nader Abdallah | Portfolio</title>
+<style>
+ *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+ body{background:#;color:#fff}
+ header{position:fixed;top:0;width:100%;background:#111;padding:15px 40px;display:flex;justify-content:space-between;align-items:center;z-index:100}
+ header b{font-size:20px} header b span{color:#}
+ nav a{color:#ccc;text-decoration:none;margin-left:20px;font-size:14px}
+ nav a:hover{color:#}
+ section{padding:90px 40px;max-width:1000px;margin:auto}
+ h2{font-size:32px;margin-bottom:30px} h2 span{color:#}
+.about{display:flex;gap:40px;align-items:center;flex-wrap:wrap;padding-top:140px}
+.about img{width:260px;height:260px;object-fit:cover;border-radius:50%;border:4px solid #}
+.about h1{font-size:38px;margin-bottom:10px}
+.about h1 span{color:#}
+.about p{color:#bbb;line-height:1.7;margin:15px 0}
+.btn{background:#;color:#000;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#;padding:25px;border-radius:15px;border:1px solid #333}
+.card h3{margin-bottom:10px;color:#}
+.card p{color:#bbb;line-height:1.6;font-size:14px}
+.skill-bar{background:#333;height:10px;border-radius:10px;margin:10px 0 20px;overflow:hidden}
+.skill-fill{height:100%;background:#}
+ input,textarea{width:100%;padding:13px;margin-bottom:15px;background:#;border:1px solid #333;border-radius:10px;color:#fff}
+ footer{text-align:center;padding:20px;color:#777;border-top:1px solid #222}
+</style>
+</head>
+<body>
+
+<header><b>Abdallah<span>.</span></b><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav></header>
+
+<section id="about" class="about">
+ <img src="https://via.placeholder.com/300" alt="Abdallah">
+ <div style="flex:1;min-width:280px">
+ <h1>Hi, I'm <span>Abdallah Nader Abdallah</span></h1>
+ <p>I'm a student passionate about technology, web development and computer hardware. I love learning new skills and building simple, clean projects that solve real problems.</p>
+ <a class="btn" href="#contact">Contact Me</a>
+ </div>
+</section>
+
+<section id="skills">
+ <h2>My <span>Skills</span></h2>
+ <p>HTML</p><div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+ <p>CSS</p><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+ <p>Computer Hardware</p><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+</section>
+
+<section id="projects">
+ <h2>My <span>Projects</span></h2>
+ <div class="grid">
+ <div class="card">
+ <h3>Garage Project</h3>
+ <p>A garage management project. The idea is to organize car parking, know if there is a free space, and manage the garage in a smart and easy way.</p>
+ <br><p style="color:#">HTML / CSS / Hardware</p>
+ </div>
+ </div>
+</section>
+
+<section id="certificates">
+ <h2>My <span>Certificates</span></h2>
+ <div class="grid">
+ <div class="card">
+ <h3>Cisco - Computer Hardware Basics</h3>
+ <p>Certificate in computer hardware fundamentals from Cisco.</p>
+ </div>
+ </div>
+</section>
+
+<section id="contact">
+ <h2>Contact <span>Me</span></h2>
+ <p style="color:#bbb;margin-bottom:20px">Email: naderelmansi2020@gmail.com</p>
+ <input type="text" placeholder="Your Name">…
